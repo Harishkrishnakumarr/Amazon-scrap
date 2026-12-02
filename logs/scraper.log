@@ -128355,3 +128355,5 @@ Call log:
 2026-11-30 04:56:17,446 - INFO - Initialized SQLite database schema at amazon_sellers.db
 2026-12-01 12:51:18,882 - INFO - Starting Amazon Multi-Category Batch Processing Mode
 2026-12-01 12:51:18,883 - INFO - Initialized SQLite database schema at amazon_sellers.db
+2026-12-02 18:59:36,637 - INFO - Starting Amazon Multi-Category Batch Processing Mode
+2026-12-02 18:59:36,638 - INFO - Initialized SQLite database schema at amazon_sellers.db
